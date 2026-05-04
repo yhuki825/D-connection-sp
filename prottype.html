@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D-connection | 歯科医院の採用支援・SNS運用</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .font-montserrat {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-2xl font-bold tracking-tighter text-blue-600 font-montserrat">D-connection</span>
+            </div>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#about" class="hover:text-blue-600 transition">ABOUT</a>
+                <a href="#service" class="hover:text-blue-600 transition">SERVICE</a>
+                <a href="#profile" class="hover:text-blue-600 transition">PROFILE</a>
+                <a href="#info" class="hover:text-blue-600 transition">INFO</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=2070" alt="歯科医院のクリーンなイメージ" class="w-full h-full object-cover opacity-20">
+        </div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-3xl">
+                <span class="inline-block px-3 py-1 bg-blue-100 text-blue-700 text-sm font-bold rounded-full mb-6">歯科医院専門のパートナー</span>
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-8">
+                    歯科の未来を、<br>
+                    <span class="text-blue-600">人と情報</span>でつなぐ。
+                </h1>
+                <p class="text-lg md:text-xl text-gray-600 mb-10 leading-relaxed">
+                    深刻な人材不足に悩む歯科業界へ、最適なマッチングを。<br class="hidden md:block">
+                    SNSを通じた「選ばれる医院づくり」を、D-connectionがトータルサポートします。
+                </p>
+                <a href="#service" class="inline-flex items-center px-8 py-4 bg-blue-600 text-white font-bold rounded-lg hover:bg-blue-700 transition shadow-lg shadow-blue-200">
+                    事業内容を見る
+                    <i data-lucide="chevron-right" class="ml-2 w-5 h-5"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-16">
+                <div class="md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=2070" alt="ミーティング風景" class="rounded-2xl shadow-2xl">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold mb-6">選ばれる歯科医院の、<br>右腕として。</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        多くの歯科医院が「採用」と「集患」の壁に直面しています。優れた技術があっても、それが伝わらなければ人は集まりません。
+                    </p>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        D-connection（ディーコネクション）は、歯科業界に特化した視点で、スタッフが「ここで働きたい」と思い、患者様が「ここへ行きたい」と思う導線を作ります。
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 mt-8">
+                        <div>
+                            <div class="text-blue-600 font-bold text-3xl mb-1">Expertise</div>
+                            <div class="text-sm text-gray-500">業界特化の知見</div>
+                        </div>
+                        <div>
+                            <div class="text-blue-600 font-bold text-3xl mb-1">Creativity</div>
+                            <div class="text-sm text-gray-500">SNSでの発信力</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Section -->
+    <section id="service" class="py-24 gradient-bg">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 font-montserrat">SERVICES</h2>
+                <div class="w-12 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Service 1 -->
+                <div class="bg-white p-10 rounded-2xl shadow-sm hover:shadow-xl transition group">
+                    <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600 mb-8 group-hover:bg-blue-600 group-hover:text-white transition">
+                        <i data-lucide="users" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">歯科医院 採用支援</h3>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        歯科衛生士・歯科助手・受付など、医院の文化にマッチした人材の採用を支援します。求人媒体の選定から原稿作成、面接のアドバイスまで、現場目線でサポート。
+                    </p>
+                    <ul class="space-y-3 text-sm text-gray-500">
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-green-500"></i> 求人原稿の最適化</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-green-500"></i> 採用ミスマッチの防止</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-green-500"></i> 定着率向上のための環境整備</li>
+                    </ul>
+                </div>
+                <!-- Service 2 -->
+                <div class="bg-white p-10 rounded-2xl shadow-sm hover:shadow-xl transition group">
+                    <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600 mb-8 group-hover:bg-blue-600 group-hover:text-white transition">
+                        <i data-lucide="smartphone" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">SNS運用代行・コンサルティング</h3>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        InstagramやTikTokを活用し、医院の「日常」や「想い」を可視化します。求職者へのアピールだけでなく、既存患者様との信頼関係構築にも寄与します。
+                    </p>
+                    <ul class="space-y-3 text-sm text-gray-500">
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-green-500"></i> アカウントの設計・投稿代行</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-green-500"></i> 撮影ディレクション</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-green-500"></i> フォロワーとのコミュニケーション管理</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Section -->
+    <section id="profile" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto bg-gray-900 text-white rounded-3xl overflow-hidden flex flex-col md:flex-row">
+                <div class="p-12 md:w-full">
+                    <h2 class="text-sm font-bold text-blue-400 uppercase tracking-widest mb-4">Representative</h2>
+                    <h3 class="text-4xl font-bold mb-6">田部 麻結 <span class="text-xl font-normal text-gray-400 ml-4 italic">Mayu Tabe</span></h3>
+                    <p class="text-gray-300 leading-relaxed mb-8">
+                        歯科業界の現場を知るからこそできる、血の通ったサポートを大切にしています。
+                        表面的な数字の改善だけでなく、院長先生やスタッフの皆様がイキイキと働ける環境を、発信と採用の側面から共に創り上げます。
+                    </p>
+                    <div class="space-y-4 border-t border-gray-800 pt-8">
+                        <div class="flex items-start space-x-4">
+                            <div class="text-blue-400 mt-1"><i data-lucide="briefcase" class="w-5 h-5"></i></div>
+                            <div>
+                                <h4 class="font-bold">D-connection 代表</h4>
+                                <p class="text-sm text-gray-400">歯科医院専門 採用・SNS戦略パートナー</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Section -->
+    <section id="info" class="py-24 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-3xl font-bold mb-12">Business Info</h2>
+                <div class="bg-white rounded-2xl p-8 shadow-sm text-left">
+                    <dl class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <dt class="font-bold text-gray-500 border-b md:border-b-0 pb-2 md:pb-0">屋号</dt>
+                        <dd class="md:col-span-2 pb-4 md:pb-0">D-connection</dd>
+                        
+                        <dt class="font-bold text-gray-500 border-b md:border-b-0 pb-2 md:pb-0">代表者</dt>
+                        <dd class="md:col-span-2 pb-4 md:pb-0">田部 麻結</dd>
+                        
+                        <dt class="font-bold text-gray-500 border-b md:border-b-0 pb-2 md:pb-0">所在地</dt>
+                        <dd class="md:col-span-2 pb-4 md:pb-0">
+                            〒157-0068<br>
+                            東京都世田谷区宇奈根2-8-29
+                        </dd>
+                        
+                        <dt class="font-bold text-gray-500 border-b md:border-b-0 pb-2 md:pb-0">事業内容</dt>
+                        <dd class="md:col-span-2">
+                            歯科医院におけるスタッフの採用支援、SNS運用、ブランディングコンサルティング
+                        </dd>
+                    </dl>
+                </div>
+                <div class="mt-16 p-8 bg-blue-50 rounded-2xl">
+                    <p class="text-blue-800 font-bold mb-4">お問い合わせは各公式SNSまたはお電話にて承っております</p>
+                    <div class="flex justify-center space-x-6">
+                        <div class="flex flex-col items-center">
+                            <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-pink-600 shadow-sm mb-2">
+                                <i data-lucide="instagram" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-xs font-bold text-gray-500 uppercase">Instagram</span>
+                        </div>
+                        <div class="flex flex-col items-center">
+                            <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-blue-500 shadow-sm mb-2">
+                                <i data-lucide="message-circle" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-xs font-bold text-gray-500 uppercase">Official Line</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white py-12 border-t border-gray-100">
+        <div class="container mx-auto px-6 text-center">
+            <div class="text-2xl font-bold tracking-tighter text-blue-600 font-montserrat mb-4">D-connection</div>
+            <p class="text-sm text-gray-400">&copy; 2024 D-connection All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Lucide icons initialization
+        lucide.createIcons();
+
+        // Simple scroll reveal effect
+        window.addEventListener('scroll', () => {
+            const elements = document.querySelectorAll('section');
+            elements.forEach(el => {
+                const rect = el.getBoundingClientRect();
+                if (rect.top < window.innerHeight * 0.8) {
+                    // Could add animation classes here
+                }
+            });
+        });
+    </script>
+</body>
+</html>
